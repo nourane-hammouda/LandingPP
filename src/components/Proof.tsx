@@ -1,4 +1,4 @@
-import { Building2, Users, Heart } from 'lucide-react';
+import { Users, Heart } from 'lucide-react';
 
 export default function Proof() {
   const testimonials = [

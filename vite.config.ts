@@ -4,7 +4,7 @@ import react from '@vitejs/plugin-react';
 // https://vitejs.dev/config/
 export default defineConfig({
   plugins: [react()],
-  base: process.env.GITHUB_PAGES ? '/Landing-page-PP/' : '/',
+  base: process.env.GITHUB_PAGES ? '/LandingPP/' : '/',
   optimizeDeps: {
     exclude: ['lucide-react'],
   },
